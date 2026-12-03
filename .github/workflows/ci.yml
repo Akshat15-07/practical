@@ -1,9 +1,9 @@
 name: GitHub Actions CI
 on:
  push:
- branches: [main, development]
+ branches: [main, workflows, lab2]
  pull_request:
- branches: [main, development]
+ branches: [main, workflows, lab2]
 jobs:
  test:
  runs-on: ubuntu-latest
